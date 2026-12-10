@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#1a0407"/><stop offset="1" stop-color="#0a0204"/></linearGradient>
+<linearGradient id="sc" x1="0" x2="1"><stop offset="0" stop-color="#ff1a1a" stop-opacity="0"/><stop offset=".5" stop-color="#ff1a1a" stop-opacity=".35"/><stop offset="1" stop-color="#ff1a1a" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="110" rx="18"/></clipPath>
+<filter id="gl"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g clip-path="url(#c)"><rect width="1000" height="110" fill="url(#bg)"/>
+<g stroke="#ff1a1a" stroke-opacity=".07"><line x1="0" y1="0" x2="0" y2="110"/><line x1="40" y1="0" x2="40" y2="110"/><line x1="80" y1="0" x2="80" y2="110"/><line x1="120" y1="0" x2="120" y2="110"/><line x1="160" y1="0" x2="160" y2="110"/><line x1="200" y1="0" x2="200" y2="110"/><line x1="240" y1="0" x2="240" y2="110"/><line x1="280" y1="0" x2="280" y2="110"/><line x1="320" y1="0" x2="320" y2="110"/><line x1="360" y1="0" x2="360" y2="110"/><line x1="400" y1="0" x2="400" y2="110"/><line x1="440" y1="0" x2="440" y2="110"/><line x1="480" y1="0" x2="480" y2="110"/><line x1="520" y1="0" x2="520" y2="110"/><line x1="560" y1="0" x2="560" y2="110"/><line x1="600" y1="0" x2="600" y2="110"/><line x1="640" y1="0" x2="640" y2="110"/><line x1="680" y1="0" x2="680" y2="110"/><line x1="720" y1="0" x2="720" y2="110"/><line x1="760" y1="0" x2="760" y2="110"/><line x1="800" y1="0" x2="800" y2="110"/><line x1="840" y1="0" x2="840" y2="110"/><line x1="880" y1="0" x2="880" y2="110"/><line x1="920" y1="0" x2="920" y2="110"/><line x1="960" y1="0" x2="960" y2="110"/></g>
+<rect x="-300" width="300" height="110" fill="url(#sc)"><animate attributeName="x" values="-300;1000" dur="4s" begin="1.2s" repeatCount="indefinite"/></rect>
+<rect width="6" height="110" fill="#ff1a1a"><animate attributeName="opacity" values="1;.4;1" dur="2s" repeatCount="indefinite"/></rect></g>
+<rect x=".5" y=".5" width="999" height="109" rx="18" fill="none" stroke="#ff1a1a" stroke-opacity=".35"/>
+<text x="40" y="72" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="52" font-weight="900" fill="#ff1a1a" fill-opacity=".18">05</text>
+<text x="120" y="56" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="32" font-weight="800" fill="#fff" letter-spacing="3" filter="url(#gl)">AUTO UPDATE</text>
+<text x="120" y="84" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="16" fill="#c9a3a6">Always on the newest version</text>
+<g transform="translate(940 55)"><circle r="10" fill="none" stroke="#ff1a1a" stroke-width="2"><animate attributeName="r" values="6;18" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.8s" repeatCount="indefinite"/></circle><circle r="5" fill="#ff1a1a"/></g>
+</svg>
